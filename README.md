@@ -96,5 +96,3 @@ These insights can help hotel owners optimize upgrades, price positioning, and m
 *Feel free to open issues or propose enhancements (e.g. adding predictive modeling, more visualizations, or deeper segmentation analysis).*
 
 
-## 📁 Repository Structure
-
